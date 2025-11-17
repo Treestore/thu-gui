@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiệp Tình Yêu Từ Anh ❤️</title>
+
+    <!-- CDN -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Local -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="icon/heart.ico" type="image/x-icon">
+</head>
+<body>
+
+    <!-- Tuyết rơi -->
+    <div id="snow-container"></div>
+
+    <!-- Nhạc nền (tự động phát khi tương tác) -->
+    <audio id="bg-music" loop>
+        <source src="LỄ ĐƯỜNG của Hải Long & Salim  KAI ĐINH  Official MV.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="card-container">
+        <div id="card" class="card">
+            <!-- MẶT TRƯỚC -->
+            <div class="card-front">
+                <div class="envelope">
+                    <div class="flap"></div>
+                    <div class="body"></div>
+                    <div class="heart-icon">❤️</div>
+                </div>
+                <h1 class="title animated infinite pulse">GỬI EM</h1>
+                <p class="subtitle">Nhấn để mở thiệp...</p>
+            </div>
+
+            <!-- MẶT SAU (lật 3D) -->
+            <div class="card-back">
+                <div class="content">
+                    <h2 class="love-title">Anh Yêu Em ❤️</h2>
+                    <p class="message">
+                        Em yêu dấu,<br><br>
+                        Dù ngày hay đêm, dù nắng hay mưa, trái tim anh luôn hướng về em.<br>
+                        Mỗi lần nghĩ đến nụ cười của em, anh lại thấy cả thế giới này thật đẹp.<br><br>
+                        <span class="highlight">Anh yêu em – không chỉ hôm nay, mà là mãi mãi.</span>
+                    </p>
+                    <div class="hearts">
+                        <span class="heart-float">❤️</span>
+                        <span class="heart-float">💕</span>
+                        <span class="heart-float">💖</span>
+                        <span class="heart-float">💞</span>
+                        <span class="heart-float">💗</span>
+                    </div>
+                    <p class="sign">— Với tất cả tình yêu, <br><b>Anh</b> —</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nút bật nhạc -->
+    <button id="music-btn" class="music-btn">
+        <i class="fas fa-music"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
